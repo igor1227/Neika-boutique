@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --color-brand-primary: #5e7736;
+  --color-brand-primary-hover: #759245;
+  --color-brand-bg: #11140d;
+  --color-brand-bg-sec: #242e18;
+  --color-brand-bg-ter: #1a2211;
+  --color-brand-text: #b6c4a8;
+  --color-brand-title: #f3f4f6;
+  --color-brand-muted: #8b997d;
+  --color-brand-border: rgba(94, 119, 54, 0.25);
+  --color-brand-danger: #b83a3a;
+  --color-brand-success: #5e7736;
+  --font-title: 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-text);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-bg-ter);
+  border-radius: 4px;
+  border: 2px solid var(--color-brand-bg);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-primary);
+}
+
+.color-nude {
+  filter: sepia(0.5) hue-rotate(-30deg) saturate(1.2) brightness(1.1);
+}
+.color-green {
+  filter: sepia(0.3) hue-rotate(50deg) saturate(1.2) brightness(0.9);
+}

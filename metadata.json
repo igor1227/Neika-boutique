@@ -1,0 +1,6 @@
+{
+  "name": "Neika Boutique",
+  "description": "Uma loja virtual premium de moda feminina com peças autênticas que abraçam o corpo do PP ao Plus Size. Inclui campanhas de brindes no carrinho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
